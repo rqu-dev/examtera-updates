@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageName": "id.examtera.browser",
+  "channel": "stable",
+  "sequence": 911,
+  "issuedAt": "2026-12-01T11:28:55Z",
+  "expiresAt": "2027-05-30T11:28:55Z",
+  "versionName": "0.9.11-preview.9",
+  "versionCode": 911,
+  "minSupportedVersionCode": 100,
+  "minSdkVersion": 26,
+  "mandatory": false,
+  "keyId": "examtera-update-v1",
+  "apk": {
+    "url": "https://github.com/rqu-dev/examtera-updates/releases/download/v0.9.11-preview.9/ExamTera-direct-release-v0.9.11-preview9-911.apk",
+    "sizeBytes": 2351882,
+    "sha256": "a377b00ded0e318e5f0ccf6cde365b83066c834dd091dabdd454580eb2bbd80e"
+  }
+}
